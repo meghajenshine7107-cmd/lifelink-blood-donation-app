@@ -1,0 +1,253 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff7f7;
+  color: #2b2b2b;
+}
+
+header {
+  background: #b71c1c;
+  color: white;
+  padding: 16px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 700;
+  text-decoration: none;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #ffd6d6;
+}
+
+.hero {
+  min-height: 470px;
+  padding: 110px 10%;
+  color: white;
+  text-align: center;
+  background: linear-gradient(rgba(130, 0, 0, 0.72), rgba(130, 0, 0, 0.72)),
+    url("https://images.unsplash.com/photo-1615461066841-6116e61058f4?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  background: #c62828;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 23px;
+  text-decoration: none;
+  cursor: pointer;
+  margin-top: 22px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #8e1717;
+}
+
+.btn-light {
+  background: white;
+  color: #b71c1c;
+}
+
+.container {
+  width: 85%;
+  max-width: 1100px;
+  margin: 55px auto;
+}
+
+.page-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.page-heading h1 {
+  color: #b71c1c;
+  font-size: 32px;
+}
+
+.page-heading p {
+  margin-top: 8px;
+  color: #666;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 32px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #c62828;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.feature-card {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.feature-card h3 {
+  color: #b71c1c;
+  margin: 12px 0;
+}
+
+.feature-icon {
+  font-size: 42px;
+}
+
+.donor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.donor-card {
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  border-left: 5px solid #c62828;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.donor-card h3 {
+  color: #b71c1c;
+}
+
+.blood-group {
+  display: inline-block;
+  margin: 10px 0;
+  background: #c62828;
+  color: white;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-weight: 600;
+}
+
+.search-box {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.search-box select {
+  flex: 1;
+}
+
+.about-box {
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  line-height: 1.9;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+footer {
+  margin-top: 60px;
+  background: #2b0b0b;
+  color: white;
+  text-align: center;
+  padding: 24px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .form-grid,
+  .features,
+  .donor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: span 1;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+}

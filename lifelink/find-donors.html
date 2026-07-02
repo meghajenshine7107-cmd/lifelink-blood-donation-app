@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Donors | LifeLink</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">❤️ LifeLink</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="find-donors.html">Find Donors</a>
+      <a href="emergency.html">Emergency</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-heading">
+      <h1>Find Blood Donors</h1>
+      <p>Search for available donors by blood group.</p>
+    </div>
+
+    <div class="card">
+      <div class="search-box">
+        <select id="searchBlood">
+          <option value="all">All Blood Groups</option>
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+        </select>
+
+        <button class="btn" onclick="searchDonors()">Search Donors</button>
+      </div>
+    </div>
+
+    <div class="donor-grid" id="donorList">
+      <div class="donor-card" data-blood="O+">
+        <h3>Arun Kumar</h3>
+        <p class="blood-group">O+</p>
+        <p>📍 Coimbatore</p>
+        <p>📞 98765 43210</p>
+      </div>
+
+      <div class="donor-card" data-blood="A+">
+        <h3>Priya S</h3>
+        <p class="blood-group">A+</p>
+        <p>📍 Chennai</p>
+        <p>📞 98765 12345</p>
+      </div>
+
+      <div class="donor-card" data-blood="B+">
+        <h3>Rahul M</h3>
+        <p class="blood-group">B+</p>
+        <p>📍 Bengaluru</p>
+        <p>📞 98765 67890</p>
+      </div>
+
+      <div class="donor-card" data-blood="AB+">
+        <h3>Kavya R</h3>
+        <p class="blood-group">AB+</p>
+        <p>📍 Coimbatore</p>
+        <p>📞 91234 56789</p>
+      </div>
+
+      <div class="donor-card" data-blood="A-">
+        <h3>Vikram S</h3>
+        <p class="blood-group">A-</p>
+        <p>📍 Chennai</p>
+        <p>📞 90000 12345</p>
+      </div>
+
+      <div class="donor-card" data-blood="O-">
+        <h3>Meena P</h3>
+        <p class="blood-group">O-</p>
+        <p>📍 Bengaluru</p>
+        <p>📞 98888 76543</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 LifeLink | Blood Donation & Emergency Match App</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

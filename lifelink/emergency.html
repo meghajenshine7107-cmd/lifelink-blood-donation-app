@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emergency Request | LifeLink</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">❤️ LifeLink</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="find-donors.html">Find Donors</a>
+      <a href="emergency.html">Emergency</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-heading">
+      <h1>Emergency Blood Request</h1>
+      <p>Fill in the details so donors can be contacted quickly.</p>
+    </div>
+
+    <div class="card">
+      <form id="emergencyForm">
+        <div class="form-grid">
+          <input type="text" placeholder="Patient Name" required />
+          <input type="tel" placeholder="Contact Number" required />
+
+          <select required>
+            <option value="">Required Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+          </select>
+
+          <input type="text" placeholder="Hospital Name" required />
+
+          <input type="text" placeholder="City" required />
+          <input type="text" placeholder="Required Units of Blood" required />
+
+          <textarea class="full-width" placeholder="Emergency details / hospital address" required></textarea>
+
+          <button class="btn full-width" type="submit">
+            Send Emergency Request
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 LifeLink | Blood Donation & Emergency Match App</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
